@@ -303,7 +303,7 @@ article a { color: var(--navy); text-decoration-color: var(--cyan); text-decorat
 
     <h2 id="what"><bdi dir="ltr">Lumin</bdi> بيعمل إيه جوّه <bdi dir="ltr">Claude</bdi></h2>
     <p><bdi dir="ltr">Lumin</bdi> أداة للـ <bdi dir="ltr">PDF</bdi> والتوقيع الإلكتروني، وليها <bdi dir="ltr">connector</bdi> في <bdi dir="ltr">Claude.</bdi> لما توصّله، <bdi dir="ltr">Claude</bdi> بيقدر يشتغل على العقود جوّه الشات ده بالترتيب:</p>
-    <div class="cards trks"><div class="card trk"><span class="num">1</span><b>يكتب العقد</b><p>تحكيله اتفقتوا على إيه، يكتب العقد ويطلّعه <bdi dir="ltr">PDF</bdi>. أو يبدأ من <bdi dir="ltr">template</bdi> عندك على <bdi dir="ltr">Lumin</bdi> ويملاه.</p></div><div class="card trk"><span class="num">2</span><b>يبعته للتوقيع</b><p>تقوله مين هيمضي، ولحد إمتى. بيعمل طلب التوقيع على <bdi dir="ltr">Lumin</bdi>، وبيسألك قبل ما أي حاجة تطلع.</p></div><div class="card trk"><span class="num">3</span><b>العميل يمضي</b><p>العميل بيمضي من الموبايل أو الكمبيوتر، ومش محتاج يعمل حساب. وتقدر تبعت العقد لحد 20 شخص.</p></div><div class="card trk"><span class="num">4</span><b>يتابع</b><p>تسأله «مين لسه مامضاش؟» يجيبلك حالة كل واحد، وتقدر تقوله يبعتلهم <bdi dir="ltr">reminder.</bdi></p></div><div class="card trk"><span class="num">5</span><b>ينزّل النسخة</b><p>لما الكل يمضي، بينزّلك النسخة الممضية و <bdi dir="ltr">Certificate of Completion</bdi> اللي فيها سجل التوقيع.</p></div></div>
+    <div class="cards trks"><div class="card trk"><span class="num">1</span><b>يكتب العقد</b><p>تحكيله اتفقتوا على إيه، أو يقراه من الإيميل لو <bdi dir="ltr">Gmail</bdi> متوصّل، يكتب العقد ويطلّعه <bdi dir="ltr">PDF</bdi>. أو يبدأ من <bdi dir="ltr">template</bdi> عندك على <bdi dir="ltr">Lumin</bdi> ويملاه.</p></div><div class="card trk"><span class="num">2</span><b>يبعته للتوقيع</b><p>تقوله مين هيمضي، ولحد إمتى. بيعمل طلب التوقيع على <bdi dir="ltr">Lumin</bdi>، وبيسألك قبل ما أي حاجة تطلع.</p></div><div class="card trk"><span class="num">3</span><b>العميل يمضي</b><p>العميل بيمضي من الموبايل أو الكمبيوتر، ومش محتاج يعمل حساب. وتقدر تبعت العقد لحد 20 شخص.</p></div><div class="card trk"><span class="num">4</span><b>يتابع</b><p>تسأله «مين لسه مامضاش؟» يجيبلك حالة كل واحد، وتقدر تقوله يبعتلهم <bdi dir="ltr">reminder.</bdi></p></div><div class="card trk"><span class="num">5</span><b>ينزّل النسخة</b><p>لما الكل يمضي، بينزّلك النسخة الممضية و <bdi dir="ltr">Certificate of Completion</bdi> اللي فيها سجل التوقيع.</p></div></div>
     <p>والـ <bdi dir="ltr">connector</bdi> شغّال في <bdi dir="ltr">Claude</bdi> على الويب والـ <bdi dir="ltr">desktop</bdi> والموبايل، وكمان في <bdi dir="ltr">Claude Code.</bdi></p>
 
     <h2 id="connect">توصّله في دقيقة</h2>
@@ -325,6 +325,10 @@ article a { color: var(--navy); text-decoration-color: var(--cyan); text-decorat
 - المدة: من [تاريخ] لـ [تاريخ]
 - شروط الإلغاء: [اكتبها]
 طلّعه PDF على Lumin ووريني النسخة قبل ما تبعت.</pre></div>
+    <h3>من الإيميل اللي اتفقتوا فيه</h3>
+    <p>عشان <bdi dir="ltr">Claude</bdi> يقرا الإيميل، لازم يكون <bdi dir="ltr">Gmail</bdi> كمان متوصّل بـ <bdi dir="ltr">Claude</bdi> من نفس المكان: <bdi dir="ltr">Customize</bdi> وبعدين <bdi dir="ltr">Connectors.</bdi></p>
+    <div class="prompt"><div class="prompt-head"><span class="t">برومبت · عقد من الإيميل</span><button class="copy">انسخ</button></div><pre>دوّر في الإيميل على آخر رسايل بيني وبين [اسم العميل أو الإيميل] واعرف اتفقنا على إيه: الخدمة والسعر والمدة.
+اكتبلي عقد على اللي اتفقنا عليه، وطلّعه PDF على Lumin، ووريني النسخة قبل ما تبعت.</pre></div>
     <h3>من الـ <bdi dir="ltr">template</bdi> بتاعك</h3>
     <div class="prompt"><div class="prompt-head"><span class="t">برومبت · من <bdi dir="ltr">template</bdi></span><button class="copy">انسخ</button></div><pre>وريني الـ templates اللي عندي على Lumin.
 استخدم template عقد الخدمات واملاه للعميل [اسم الشركة]، بقيمة [المبلغ]، ويبدأ [التاريخ].</pre></div>
